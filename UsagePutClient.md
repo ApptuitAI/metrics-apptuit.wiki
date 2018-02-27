@@ -1,29 +1,28 @@
-The `ApptuitPutClient`, included in JInsight, provides a low-level API to upload metrics to Apptuit from Java.
+The `ApptuitPutClient`, included in metrics-apptuit, provides a low-level API to upload metrics to Apptuit from Java. The data is compressed with gzip and securely sent over HTTPS by default.
 
-This approach is recommended only if you already have a framework to collect metrics in your application and are looking for API to report these metrics to Apptuit. For most users, [installing the JInsight Java Agent](UsageJInsightAgent), is a convenient way to access [wide array of metrics](Metrics),  "no coding necessary". If these out-of-box metrics are in-sufficient, it is highly recommended that you use [Dropwizard metrics](http://metrics.dropwizard.io/) to instrument your Java code. JInsight [seamlessly integrates with Dropwizard Metrics](UsageDropwizard), to report the metrics to Apptuit.
 
-The data is compressed with gzip and securely sent over HTTPS by default.
+Using this API is recommended only if you already have a framework to collect metrics in your application and are looking for API to report these metrics to Apptuit. For most users, it is highly recommended that you use [Dropwizard metrics](http://metrics.dropwizard.io/) to instrument your Java code. metrics-apptuit [seamlessly integrates with Dropwizard Metrics](UsageDropwizard), to report the metrics to Apptuit.
+
+**Aside:** [JInsight](https://github.com/ApptuitAI/JInsight) provides a java-agent that extracts a [wide array of metrics](https://github.com/ApptuitAI/JInsight/wiki/Metrics), from a JVM process - "no coding necessary". If you dig metrics, you will love JInsight!
 
 ## 1. Include maven dependencies
 
 If you are using Maven/Gradle/Ivy, you can get the dependency definition from
-the [JInsight project on Bintray](https://bintray.com/apptuitai/maven/jinsight/_latestVersion)
-
-Alternatively you could download the latest jar from the [Releases Page](https://github.com/ApptuitAI/JInsight/releases)
+the [metrics-apptuit project on Bintray](https://bintray.com/apptuitai/maven/metrics-apptuit/_latestVersion)
 
 Sample snippet for a Maven pom.xml:
 ```xml
 <repositories>
   <repository>
-    <id>jinsight-bintray</id>
+    <id>apptuitai-bintray</id>
     <url>https://dl.bintray.com/apptuitai/maven</url>
   </repository>
 </repositories>
 <dependencies>
   <dependency>
     <groupId>ai.apptuit</groupId>
-    <artifactId>jinsight</artifactId>
-    <version>${jinsight.version}</version>
+    <artifactId>metrics-apptuit</artifactId>
+    <version>${metrics.apptuit.version}</version>
   </dependency>
 ```
 

@@ -1,29 +1,27 @@
 [Dropwizard metrics](http://metrics.dropwizard.io/) is a powerful java library to measure the behavior of critical components in your production environment.
 
-If you are using Dropwizard Metrics to instrument your code, you can use JInsight, to report the metrics directly to Apptuit. It is as simple as 1-2-3
+If you are using Dropwizard Metrics to instrument your code, you can use metrics-apptuit, to report the metrics directly to Apptuit. It is as simple as 1-2-3
 
-**Note:** JInsight also provides a java-agent that extracts a [wide array of metrics](Metrics), from a JVM process - "no coding necessary". Dropwizard integration is recommended only if these out-of-box metrics are inadequate.
+**Aside:** [JInsight](https://github.com/ApptuitAI/JInsight) provides a java-agent that extracts a [wide array of metrics](https://github.com/ApptuitAI/JInsight/wiki/Metrics), from a JVM process - "no coding necessary". If you dig metrics, you will love JInsight!
 
 ## 1. Include maven dependencies
 
 If you are using Maven/Gradle/Ivy, you can get the dependency definition from
-the [JInsight project on Bintray](https://bintray.com/apptuitai/maven/jinsight/_latestVersion)
-
-Alternatively you could download the latest jar from the [Releases Page](https://github.com/ApptuitAI/JInsight/releases)
+the [JInsight project on Bintray](https://bintray.com/apptuitai/maven/metrics-apptuit/_latestVersion)
 
 Sample snippet for a Maven pom.xml:
 ```xml
 <repositories>
   <repository>
-    <id>jinsight-bintray</id>
+    <id>apptuitai-bintray</id>
     <url>https://dl.bintray.com/apptuitai/maven</url>
   </repository>
 </repositories>
 <dependencies>
   <dependency>
     <groupId>ai.apptuit</groupId>
-    <artifactId>jinsight</artifactId>
-    <version>${jinsight.version}</version>
+    <artifactId>metrics-apptuit</artifactId>
+    <version>${metrics.apptuit.version}</version>
   </dependency>
 </dependencies>
 ```

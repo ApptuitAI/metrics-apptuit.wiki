@@ -7,7 +7,7 @@ If you are using Dropwizard Metrics to instrument your code, you can use metrics
 ## 1. Include maven dependencies
 
 If you are using Maven/Gradle/Ivy, you can get the dependency definition from
-the [JInsight project on Bintray](https://bintray.com/apptuitai/maven/metrics-apptuit/_latestVersion)
+the [metrics-apptuit project on Bintray](https://bintray.com/apptuitai/maven/metrics-apptuit/_latestVersion)
 
 Sample snippet for a Maven pom.xml:
 ```xml

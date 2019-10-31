@@ -1,4 +1,4 @@
-The `ApptuitPutClient`, included in metrics-apptuit, provides a low-level API to upload metrics to Apptuit from Java. The data is compressed with gzip and securely sent over HTTPS by default.
+The `ApptuitPutClient`, included in metrics-apptuit-send-client (and metrics-apptuit-dropwizard), provides a low-level API to upload metrics to Apptuit from Java. The data is compressed with gzip and securely sent over HTTPS by default.
 
 
 Using this API is recommended only if you already have a framework to collect metrics in your application and are looking for API to report these metrics to Apptuit. For most users, it is highly recommended that you use [Dropwizard metrics](http://metrics.dropwizard.io/) to instrument your Java code. metrics-apptuit [seamlessly integrates with Dropwizard Metrics](UsageDropwizard), to report the metrics to Apptuit.

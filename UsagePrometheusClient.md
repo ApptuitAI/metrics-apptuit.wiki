@@ -35,4 +35,18 @@ It is highly recommended that you re-use `PrometheusClient` instance to effectiv
 
 ```java
     QueryResponse response = client.query(System.currentTimeMillis()-300000, System.currentTimeMillis(), "node_cpu_used_percent{env='prd'}";
+    if (response.getStatus() == AbstractResponse.STATUS.error) {
+      System.err.println("ERROR [" + response.getErrorType() + "]: " + response.getError());
+    } else {
+      List<String> warnings = response.getWarnings();
+      if (warnings.size() > 0) {
+        System.err.println("WARNINGS: " + warnings);
+      }
+      for (TimeSeries series : ((MatrixResult) response.getResult()).getSeries()) {
+        System.out.println("Series: " + series.getLabels());
+        for (TimeSeries.Tuple dataPoint : series.getValues()) {
+          System.out.println(dataPoint.getTimestamp() + ":" + dataPoint.getValue());
+        }
+      }
+    }
 ```

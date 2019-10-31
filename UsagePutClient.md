@@ -20,8 +20,8 @@ Sample snippet for a Maven pom.xml:
 </repositories>
 <dependencies>
   <dependency>
-    <groupId>ai.apptuit</groupId>
-    <artifactId>metrics-apptuit</artifactId>
+    <groupId>ai.apptuit.metrics</groupId>
+    <artifactId>>metrics-apptuit-send-client</artifactId>
     <version>${metrics.apptuit.version}</version>
   </dependency>
 ```

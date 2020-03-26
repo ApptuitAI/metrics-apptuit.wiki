@@ -29,7 +29,7 @@ Sample snippet for a Maven pom.xml:
 ## 2. Create a client
 
 ```java
-  private static final ApptuitPutClient putClient = new ApptuitPutClient(APPTUIT_API_KEY, GLOBAL_TAGS_MAP);
+  private static final ApptuitPutClient client = new ApptuitPutClient(APPTUIT_API_KEY, GLOBAL_TAGS_MAP);
 ```
 
 `APPTUIT_API_KEY` is the Access Token for Apptuit  
@@ -41,5 +41,9 @@ It is highly recommended that you re-use ApptuitPutClient instance to effectivel
 
 ```java
     Collection<DataPoint> dataPoints = myDataPoints;
-    putClient.put(dataPoints);
+    try {
+        client.send(dataPoints);
+    } catch (ResponseStatusException rse) {
+        //handle exception
+    }
 ```
